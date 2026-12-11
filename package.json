@@ -10,10 +10,10 @@
         "dev": "nodemon"
     },
     "dependencies": {
-        "ejs": "^3.1.10",
+        "ejs": "^7.0.2",
         "express": "^5.3.0"
     },
     "devDependencies": {
-        "nodemon": "^2.0.19"
+        "nodemon": "^3.1.14"
     }
 }
